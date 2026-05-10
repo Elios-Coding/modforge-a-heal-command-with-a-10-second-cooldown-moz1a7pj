@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "a-heal-command-with-a-10-second-cooldown-moz1a7pj",
+  "version": "${version}",
+  "name": "A Heal Command With A 10 Second Cooldown",
+  "description": "Adds a /heal command that fully restores health and hunger with a 10 second per-player cooldown.",
+  "authors": [
+    "Elio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/a-heal-command-with-a-10-second-cooldown-moz1a7pj/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.modforge.ahealcommandwitha10secondcooldown.AHealCommandWithA10SecondCooldownMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
